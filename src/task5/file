@@ -1,0 +1,8 @@
+CompletableFuture va Future o'rtasidag farq?
+Future bu colable dan qaytayotgan qiymatlar o'zida saqlovchi interface hisoblanadi;
+Future asosiy kamchiliklaridan bu colabldan olgan qiymatlarn biz get() metodi bilan olamiz
+shu yerda biz get metodi orqali qiymat olganimizda to qiymat olguncha boshqalarni blocklab qo'yadi.
+Java buni oldini olib CompletableFuture classini ishga tushurishgan bu Futuredan nima farqi bor bunda
+qiymatlarni get qilib olsa bo'ladi lekin tavsiya etilmaydi CFuture da o'zining metodlari bor
+supplyAsync(), thenApply(), thenAccept() metodlari bilan ishlanadi;
+

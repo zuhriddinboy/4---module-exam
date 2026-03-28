@@ -1,0 +1,11 @@
+Thread Pools nima, nima ucbun qo'shilgan va javada qanday thread poollar yaratsa bo'ladi.
+Thread pool - bu threadlar hovuzi deb atashadi, Thread pool o'zi nima uvhun qo'shilgan
+bizning avvalgi yaratgan thrradlarimiz task bajaradi va o'lardi, Java shunigan Thread poolni qo'shgan
+yani bunda threadlar kelgan tasklarni bajaradi va o'lmaydi yana tasklar kelishini kutadi.
+Asosan singleThreadPool(), fixedThreadPool(), cashedThreadPool(), ishlatiladi
+singleThreadPool - bu thread pool asosan bittalik tasklar uchun ishlatiladi
+fixedThreadPool - thread poolda asosan kampyuterning yadrosi qancha bo'lsa shuncha thread yaratiladi
+va kelayotgan tasklarni navbatma navbat bajaradilar.
+cashedThreadPool - bu tread pool qanday ishlaydi bunda threadlar taskga qara moslashadilar
+agar task 100 bolsa 100 ta thread yaratiladi 1 ta task bo'lsa q thread yartailadi;
+ko'pincha shular ishlatiladi yana vaqt bo'yicha ishlaydigan thread poolar ham bor.
